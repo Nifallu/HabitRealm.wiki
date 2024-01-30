@@ -136,10 +136,10 @@
 | hashed_password | varchar   | not null                  |
 | party_id        | integer   |                           |
 
-* 'party_id' references 'parties.id' on parties table
+* `party_id` references `parties.id` on parties table
 
 
-## 'habits'
+## `habits`
 
 | column name     | data type   | details                  |
 |-----------------|-------------|--------------------------|
@@ -154,7 +154,7 @@
 * `user_id` references `users.id` on `users` table
 
 
-## 'quests'
+## `quests`
 
 | column name     | data type   | details                  |
 |-----------------|-------------|--------------------------|
@@ -165,7 +165,7 @@
 | updated_at      | datetime   |                           |
 
 
-## 'users_quests
+## `users_quests`
 
 | column name     | data type   | details                  |
 |-----------------|-------------|--------------------------|
@@ -174,10 +174,10 @@
 | quest_id        | integer     | not null, foreign key    |
 
 * `user_id` references `users.id` on `users` table
-* 'quest_id references `quests.id` on `quests` table
+* `quest_id` references `quests.id` on `quests` table
 
 
-## 'to_dos'
+## `to_dos`
 
 | column name     | data type   | details                  |
 |-----------------|-------------|--------------------------|
@@ -192,7 +192,7 @@
 
 * `user_id` references `users.id` on `users` table
 
-# 'parties'
+# `parties`
 
 | column name     | data type   | details                  |
 |-----------------|-------------|--------------------------|
@@ -205,7 +205,7 @@
 
 * `creator_id` references `users.id` on `users` table
 
-## 'stats' 
+## `stats`
 
 | column name      | data type  | details                     |
 |------------------|------------|-----------------------------|
