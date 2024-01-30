@@ -1,6 +1,7 @@
 # **Database Schema**
 
-![Untitled (3)](https://github.com/Nifallu/HabitRealm/assets/138709205/8e26e78a-25c9-4945-9fe4-656220d81786)
+
+![Untitled (5)](https://github.com/Nifallu/HabitRealm/assets/138709205/d360d110-b839-4865-b924-ca9c2464c7c9)
 
 
 ## Users
@@ -119,6 +120,32 @@
 
     * Retrieves statistical analytics for the logged-in user.
 
+## Avatar
+
+* POST /api/avatar
+
+    * Creates a new personalized avatar for the logged-in user.
+
+* GET /api/avatar
+
+    * Retrieves the current avatar configuration for the logged-in user.
+
+* GET /api/avatar/elements
+
+    * Retrieves a list of available pre-defined avatar elements.
+
+* POST /api/avatar/purchase/:element_id
+
+    * Purchases a special avatar element as a reward for the logged-in user.
+
+* PUT /api/avatar
+
+   * Updates the current avatar configuration for the logged-in user.
+
+* GET /api/party/members
+
+   * Retrieves a list of party members with their avatars.
+
 
 ## `users`
 
@@ -135,9 +162,9 @@
 
 ## `habits`
 
-| column name     | data type   | details                  |
-|-----------------|-------------|--------------------------|
-| habit_id         | integer    | not null, primary key    |
+| column name      | data type  | details                  |
+|------------------|------------|--------------------------|
+| id               | integer    | not null, primary key    |
 | user_id          | integer    | not null, foreign key    |
 | name             | string     | not null                 |
 | description      | textarea   | not null                 |
@@ -153,9 +180,9 @@
 
 ## `quests`
 
-| column name     | data type   | details                  |
-|-----------------|-------------|--------------------------|
-| quest_id        | integer    | not null, primary key     |
+| column name     | data type  | details                   |
+|-----------------|------------|---------------------------|
+| id              | integer    | not null, primary key     |
 | name            | string     | not null                  |
 | description     | textarea   | not null                  |
 | progress        | integer    |                           |
@@ -175,16 +202,32 @@
 * `quest_id` references `quests.id` on `quests` table
 
 
-## `Rewards`
+## `rewards`
 | column name     | data type   | details                  |
 |-----------------|-------------|--------------------------|
+| id              | integer     | not null, primary key    |
+| name            | string      | not null                 |
+| description     | textarea    | not null                 |
+| cost            | integer     | not null                 |
+| image_url       | URL         |                          |
+
+
+## `users_rewards`
+| column name     | data type   | details                  |
+|-----------------|-------------|--------------------------|
+| id              | integer     | not null, primary key    |
+| user_id         | integer     | not null, foreign key    |
+| reward_id       | integer     | not null, foreign key    |
+
+* `user_id` references `users.id` on `users` table
+* `reward_id` references `reward.id on `rewards` table
 
 
 # `parties`
 
-| column name     | data type   | details                  |
-|-----------------|-------------|--------------------------|
-| party_id        | integer    | not null, primary key     |
+| column name     | data type  | details                   |
+|-----------------|------------|---------------------------|
+| id              | integer    | not null, primary key     |
 | creator_id      | integer    | not null, foreign key     |
 | name            | string     | not null                  |
 | description     | textarea   | not null                  |
@@ -197,7 +240,23 @@
 
 | column name      | data type  | details                     |
 |------------------|------------|-----------------------------|
-| stat_id          | integer    | not null, primary key       |
+| id               | integer    | not null, primary key       |
 | user_id          | integer    | not null                    |
 | completion_rate  | float      | not null                    |
 | date             |            | not null                    |
+
+## `avatars`
+
+| column name      | data type  | details                     |
+|------------------|------------|-----------------------------|
+| id               | integer    | not null, primary key       |
+| user_id          | integer    | not null                    |
+| accessories_id   | integer    | not null                    |
+
+## `avatar_rewards`
+
+| column name      | data type  | details                     |
+|------------------|------------|-----------------------------|
+| id               | integer    | not null, primary key       |
+| avatar_id        | integer    | not null                    |
+| reward_id        | integer    | not null                    |
