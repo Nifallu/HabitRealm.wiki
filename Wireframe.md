@@ -1,1 +1,2 @@
-![HabitRealm](https://github.com/Nifallu/HabitRealm/assets/138709205/117f4fe3-892f-470d-b30d-42c1202d796c)
+
+![HabitRealm (1)](https://github.com/Nifallu/HabitRealm/assets/138709205/21b620a4-b84a-41c6-9b91-27547c49beb9)
