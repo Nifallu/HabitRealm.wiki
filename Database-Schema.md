@@ -1,9 +1,11 @@
 # **Database Schema**
 
-![Database Schema](https://dbdiagram.io/d/65b8534cac844320aefdd59f)
 
+![Untitled](https://github.com/Nifallu/HabitRealm/assets/138709205/7ceaf081-368a-4a98-ac6e-14889a575b2e)
 
 ## Users
+![Untitled](https://github.com/Nifallu/HabitRealm/assets/138709205/7ceaf081-368a-4a98-ac6e-14889a575b2e)
+
 
 * GET /api/users/
 
