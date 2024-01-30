@@ -70,23 +70,28 @@
 
     * Deletes an existing quest for the logged-in user.
 
-## To-Do List
 
-* POST /api/tasks
+## Rewards
 
-    * Creates a new task for the logged-in user.
+* POST /api/rewards
 
-* GET /api/tasks
+    * Creates a new reward for the logged-in user (redeems a reward).
 
-    * Retrieves a list of tasks for the logged-in user.
+* GET /api/rewards
 
-* PUT /api/tasks/:task_id
+    * Retrieves a list of available rewards in the Rewards Shop.
 
-    * Updates an existing task for the logged-in user.
+* GET /api/user/rewards
 
-* DELETE /api/tasks/:task_id
+    * Retrieves a list of rewards acquired by the logged-in user.
 
-    * Deletes an existing task for the logged-in user.
+* PUT /api/user/rewards/:reward_id
+
+    * Updates an existing acquired reward for the logged-in user.
+
+* DELETE /api/user/rewards/:reward_id
+
+    * Removes an acquired reward from the user's inventory.
 
 
 ## Parties/Groups
@@ -170,20 +175,10 @@
 * `quest_id` references `quests.id` on `quests` table
 
 
-## `to_dos`
-
+* `Rewards
 | column name     | data type   | details                  |
 |-----------------|-------------|--------------------------|
-| task_id         | integer    | not null, primary key     |
-| user_id         | integer    | not null, foreign key     |
-| title           | string     | not null                  |
-| description     | textarea   | not null                  |
-| due_date        | datetime   | not null                  |
-| priority        | integer    | not null                  |
-| created_at      | datetime   | not null                  |
-| updated_at      | datetime   |                           |
 
-* `user_id` references `users.id` on `users` table
 
 # `parties`
 
