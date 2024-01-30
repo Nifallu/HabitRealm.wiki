@@ -1,6 +1,6 @@
 # **Database Schema**
 
-![Untitled (2)](https://github.com/Nifallu/HabitRealm/assets/138709205/851c0456-3a1e-4234-bdc2-b182c36dc613)
+![Untitled (3)](https://github.com/Nifallu/HabitRealm/assets/138709205/8e26e78a-25c9-4945-9fe4-656220d81786)
 
 
 ## Users
@@ -115,19 +115,6 @@
     * Retrieves statistical analytics for the logged-in user.
 
 
-## Increment Buttons
-
-* POST /api/habits/:habit_id/increment
-
-    * Increments the completion count of a habit for the logged-in user.
-
-* POST /api/habits/:habit_id/decrement
-
-    * Decrements the completion count of a habit for the logged-in user.
-
-
-
-
 ## `users`
 
 | column name     | data type | details                   |
@@ -150,7 +137,7 @@
 | name             | string     | not null                 |
 | description      | textarea   | not null                 |
 | frequency        | float      | not null                 |
-| complete         | boolean    | not null                 |
+| count            | integer    | not null                 |
 | quest_id         | integer    |                          |
 | created_at       | datetime   | not null                 |
 | updated_at       | datetime   |                          |
@@ -166,6 +153,7 @@
 | quest_id        | integer    | not null, primary key     |
 | name            | string     | not null                  |
 | description     | textarea   | not null                  |
+| progress        | integer    |                           |
 | created_at      | datetime   | not null                  |
 | updated_at      | datetime   |                           |
 
