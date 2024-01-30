@@ -134,9 +134,12 @@
 | username        | string    | not null, unique          |
 | email           | string    | not null, unique          |
 | hashed_password | varchar   | not null                  |
+| party_id        | integer   |                           |
+
+* 'party_id' references 'parties.id' on parties table
 
 
-## 'Habits'
+## 'habits'
 
 | column name     | data type   | details                  |
 |-----------------|-------------|--------------------------|
@@ -151,7 +154,7 @@
 * `user_id` references `users.id` on `users` table
 
 
-## 'Quests'
+## 'quests'
 
 | column name     | data type   | details                  |
 |-----------------|-------------|--------------------------|
@@ -165,7 +168,7 @@
 * `user_id` references `users.id` on `users` table
 
 
-## 'To_Do'
+## 'to_dos'
 
 | column name     | data type   | details                  |
 |-----------------|-------------|--------------------------|
@@ -180,7 +183,7 @@
 
 * `user_id` references `users.id` on `users` table
 
-# 'Parties'
+# 'parties'
 
 | column name     | data type   | details                  |
 |-----------------|-------------|--------------------------|
@@ -193,18 +196,7 @@
 
 * `creator_id` references `users.id` on `users` table
 
-
-## 'Party_Members'
-
-| column name   | data type   | details                   |
-|---------------|-------------|---------------------------|
-| user_id       | integer     | foreign key               |
-| party_id      | integer     | foreign key               |
-
-* `user_id` references `users.id` on `users` table
-* 'party_it references  'party.id on 'parties' table
-
-## 'Stats' 
+## 'stats' 
 
 | column name      | data type  | details                     |
 |------------------|------------|-----------------------------|
