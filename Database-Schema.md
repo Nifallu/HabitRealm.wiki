@@ -1,6 +1,7 @@
 # **Database Schema**
 
-![Untitled (1)](https://github.com/Nifallu/HabitRealm/assets/138709205/ba797164-3d96-4c3d-8e12-9e2b8ddf4d33)
+![Untitled (2)](https://github.com/Nifallu/HabitRealm/assets/138709205/851c0456-3a1e-4234-bdc2-b182c36dc613)
+
 
 ## Users
 
@@ -149,6 +150,8 @@
 | name             | string     | not null                 |
 | description      | textarea   | not null                 |
 | frequency        | float      | not null                 |
+| complete         | boolean    | not null                 |
+| quest_id         | integer    |                          |
 | created_at       | datetime   | not null                 |
 | updated_at       | datetime   |                          |
 
