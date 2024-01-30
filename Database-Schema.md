@@ -253,6 +253,9 @@
 | user_id          | integer    | not null                    |
 | accessories_id   | integer    | not null                    |
 
+* `user_id` references `users.id` on `users` table
+
+
 ## `avatar_rewards`
 
 | column name      | data type  | details                     |
@@ -260,3 +263,6 @@
 | id               | integer    | not null, primary key       |
 | avatar_id        | integer    | not null                    |
 | reward_id        | integer    | not null                    |
+
+* `avatar_id` references `avatar.id on `avatars` table
+* `reward_id` references `reward.id on `rewards` table
