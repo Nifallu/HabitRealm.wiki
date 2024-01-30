@@ -12,6 +12,8 @@
 
 ## 'Habits'
 
+| column name     | data type   | details                  |
+|-----------------|-------------|--------------------------|
 | habit_id         | integer    | not null, primary key    |
 | user_id          | integer    | not null, foreign key    |
 | name             | string     | not null                 |
@@ -25,6 +27,8 @@
 
 ## 'Quests'
 
+| column name     | data type   | details                  |
+|-----------------|-------------|--------------------------|
 | quest_id        | integer    | not null, primary key     |
 | user_id         | integer    | not null, foreign key     |
 | name            | string     | not null                  |
@@ -37,6 +41,8 @@
 
 ## 'To_Do'
 
+| column name     | data type   | details                  |
+|-----------------|-------------|--------------------------|
 | task_id         | integer    | not null, primary key     |
 | user_id         | integer    | not null, foreign key     |
 | title           | string     | not null                  |
@@ -50,6 +56,8 @@
 
 # 'Parties'
 
+| column name     | data type   | details                  |
+|-----------------|-------------|--------------------------|
 | party_id        | integer    | not null, primary key     |
 | creator_id      | integer    | not null, foreign key     |
 | name            | string     | not null                  |
@@ -62,6 +70,8 @@
 
 ## 'Party_Members'
 
+| column name   | data type   | details                   |
+|---------------|-------------|---------------------------|
 | user_id       | integer     | foreign key               |
 | party_id      | integer     | foreign key               |
 
@@ -70,6 +80,8 @@
 
 ## 'Stats' 
 
+| column name      | data type  | details                     |
+|------------------|------------|-----------------------------|
 | stat_id          | integer    | not null, primary key       |
 | user_id          | integer    | not null                    |
 | completion_rate  | float      | not null                    |
