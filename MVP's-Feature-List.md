@@ -14,12 +14,13 @@
 * Users can update the details of an existing quest.
 * Users can delete a quest that is no longer relevant.
 
-## To-Do List
+## Rewards
 
-* Users can add a new task to their To-Do list, including title, description, due date, and priority.
-* Users can view existing tasks along with their due dates and priorities.
-* Users can edit the details of an existing task.
-* Users can delete a task that is no longer relevant.
+* Users can view a list of available rewards in the Rewards Shop.
+* Users can view a list of rewards they have purchased or acquired.
+* Users can redeem a reward by spending their earned points or virtual currency.
+* Users can update the name, description, or other customizable attributes of a purchased or acquired reward.
+* Users can remove a reward from their inventory. 
 
 ## Parties/Groups
 
@@ -35,7 +36,10 @@
 * Users can view graphs and charts illustrating completion rates over time.
 * Users can customize the time range for viewing statistics.
 
-## Increment Buttons
+## Avatar
 
-* Users can use the "+" button to increment the completion count of a habit.
-* Users can use the "-" button to decrement the completion count if a mistake is made.
+*Users can create a personalized avatar for their profile.
+*Users can choose from a variety of pre-defined avatar elements.
+*Users can purchase special avatar elements as rewards
+*Users can preview how an avatar element will look on their avatar before making a purchase or selection
+*Users can see the avatars of other party members in the Parties section
