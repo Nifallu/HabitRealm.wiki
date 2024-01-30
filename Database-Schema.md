@@ -156,6 +156,7 @@
 | updated_at       | datetime   |                          |
 
 * `user_id` references `users.id` on `users` table
+* `quest_id` references `quests.id` on `quests` table
 
 
 ## `quests`
