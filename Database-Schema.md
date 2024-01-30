@@ -175,7 +175,7 @@
 * `quest_id` references `quests.id` on `quests` table
 
 
-* `Rewards
+## `Rewards`
 | column name     | data type   | details                  |
 |-----------------|-------------|--------------------------|
 
