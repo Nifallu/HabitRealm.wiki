@@ -108,7 +108,7 @@
         * I can see a comprehensive list of available rewards in the Rewards Shop and a separate list of rewards I've acquired.
         * So that I can explore new incentives and keep track of my accomplishments.
 
-####Update Reward
+#### Update Reward
 * As a user personalizing my rewards, I want to update the name, description, or other attributes of a reward I've acquired.
     * When I'm on the Rewards page:
         * I can modify the details of a reward I've acquired, such as its name or description.
@@ -155,3 +155,37 @@
         * I can view graphs and charts illustrating my completion rates over time.
         * I can customize the time range for which I want to view statistics.
         * So that I can analyze my habits and tasks, identify patterns, and make informed adjustments.
+
+
+
+### Avatar
+
+####Create Avatar
+* As a user seeking personalization, I want to create a unique avatar for my profile.
+    * When I'm on the Avatar page:
+        * I can select and customize different avatar elements, such as head, body, legs, and accessories.
+        * So that I can represent myself uniquely within the application.
+
+####Choose Avatar Elements
+* As a user customizing my avatar, I want to choose from a variety of pre-defined avatar elements.
+    * When I'm on the Avatar page:
+        * I can browse and select from a diverse set of pre-defined options for my avatar's accessories.
+        * So that I can easily personalize my avatar with elements that match my preferences.
+
+#### Purchase Special Avatar Elements
+* As a user aiming to enhance my avatar, I want to purchase special avatar elements as rewards.
+    * When I'm on the Avatar page:
+        * I can explore and acquire unique or premium avatar elements by spending my earned points or virtual currency.
+        * So that I can showcase special achievements or features through my avatar.
+
+#### Preview Avatar Element
+* As a user considering avatar customization, I want to preview how an avatar element will look before making a purchase or selection.
+    * When I'm on the Avatar page:
+        * I can preview the appearance of an avatar element on my avatar before finalizing my choice.
+        * So that I can make informed decisions about the customization of my avatar.
+
+#### See Party Members' Avatars
+* As a user engaging with my party, I want to see the avatars of other party members in the Parties section.
+    * When I'm on the Parties page:
+        * I can view the avatars of other party members.
+        * So that I can visually connect with and recognize my party members within the community.
