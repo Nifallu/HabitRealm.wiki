@@ -1,7 +1,6 @@
 # **Database Schema**
 
-
-![Untitled](https://github.com/Nifallu/HabitRealm/assets/138709205/7ceaf081-368a-4a98-ac6e-14889a575b2e)
+![Untitled (1)](https://github.com/Nifallu/HabitRealm/assets/138709205/ba797164-3d96-4c3d-8e12-9e2b8ddf4d33)
 
 ## Users
 
