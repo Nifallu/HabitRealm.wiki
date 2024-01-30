@@ -173,6 +173,8 @@
 | user_id         | integer     | not null, foreign key    |
 | quest_id        | integer     | not null, foreign key    |
 
+* `user_id` references `users.id` on `users` table
+* 'quest_id references `quests.id` on `quests` table
 
 
 ## 'to_dos'
