@@ -160,13 +160,13 @@
 
 ### Avatar
 
-####Create Avatar
+#### Create Avatar
 * As a user seeking personalization, I want to create a unique avatar for my profile.
     * When I'm on the Avatar page:
         * I can select and customize different avatar elements, such as head, body, legs, and accessories.
         * So that I can represent myself uniquely within the application.
 
-####Choose Avatar Elements
+#### Choose Avatar Elements
 * As a user customizing my avatar, I want to choose from a variety of pre-defined avatar elements.
     * When I'm on the Avatar page:
         * I can browse and select from a diverse set of pre-defined options for my avatar's accessories.
