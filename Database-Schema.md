@@ -1,5 +1,131 @@
 # **Database Schema**
 
+
+## Users
+
+* GET /api/users/
+
+    * Returns the information for all users.
+
+* GET /api/users/:id
+
+    * Returns the information for one user.
+
+
+## Sessions
+
+* GET /api/auth/
+
+    * Returns the information for the logged-in user.
+
+* POST /api/auth/signup
+
+    * Signs a new user up.
+
+* POST /api/auth/login
+
+    * Logs in a user.
+
+* DELETE /api/auth/
+
+    * Logs out a user.
+
+
+## Habit Tracking
+
+* POST /api/habits
+
+    * Creates a new habit for the logged-in user.
+
+* GET /api/habits
+
+    * Retrieves a list of habits for the logged-in user.
+
+* PUT /api/habits/:habit_id
+
+    * Updates an existing habit for the logged-in user.
+
+* DELETE /api/habits/:habit_id
+
+    * Deletes an existing habit for the logged-in user.
+
+
+## Quests
+
+* POST /api/quests
+
+    * Creates a new quest for the logged-in user.
+
+* GET /api/quests
+
+    * Retrieves a list of quests for the logged-in user.
+
+* PUT /api/quests/:quest_id
+
+    * Updates an existing quest for the logged-in user.
+
+* DELETE /api/quests/:quest_id
+
+    * Deletes an existing quest for the logged-in user.
+
+## To-Do List
+
+* POST /api/tasks
+
+    * Creates a new task for the logged-in user.
+
+* GET /api/tasks
+
+    * Retrieves a list of tasks for the logged-in user.
+
+* PUT /api/tasks/:task_id
+
+    * Updates an existing task for the logged-in user.
+
+* DELETE /api/tasks/:task_id
+
+    * Deletes an existing task for the logged-in user.
+
+
+## Parties/Groups
+
+* POST /api/parties
+
+    * Creates a new party/group for the logged-in user.
+
+* GET /api/parties
+
+    * Retrieves a list of parties/groups for the logged-in user.
+
+* PUT /api/parties/:party_id
+
+    * Updates an existing party/group for the logged-in user.
+
+* DELETE /api/parties/:party_id
+
+    * Deletes an existing party/group for the logged-in user.
+
+
+## Statistical Analytics
+
+* GET /api/analytics
+
+    * Retrieves statistical analytics for the logged-in user.
+
+
+## Increment Buttons
+
+* POST /api/habits/:habit_id/increment
+
+    * Increments the completion count of a habit for the logged-in user.
+
+* POST /api/habits/:habit_id/decrement
+
+    * Decrements the completion count of a habit for the logged-in user.
+
+
+
+
 ## `users`
 
 | column name     | data type | details                   |
