@@ -159,13 +159,20 @@
 | column name     | data type   | details                  |
 |-----------------|-------------|--------------------------|
 | quest_id        | integer    | not null, primary key     |
-| user_id         | integer    | not null, foreign key     |
 | name            | string     | not null                  |
 | description     | textarea   | not null                  |
 | created_at      | datetime   | not null                  |
 | updated_at      | datetime   |                           |
 
-* `user_id` references `users.id` on `users` table
+
+## 'users_quests
+
+| column name     | data type   | details                  |
+|-----------------|-------------|--------------------------|
+| id              | integer     | not null, primary key    |
+| user_id         | integer     | not null, foreign key    |
+| quest_id        | integer     | not null, foreign key    |
+
 
 
 ## 'to_dos'
