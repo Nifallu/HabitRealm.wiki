@@ -1,6 +1,7 @@
 # **Database Schema**
 
-![Database Schema](https://dbdiagram.io/e/65b8534cac844320aefdd59f/65b85353ac844320aefdd5f8)
+![Database Schema](https://dbdiagram.io/d/65b8534cac844320aefdd59f)
+
 
 ## Users
 
