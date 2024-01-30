@@ -1,5 +1,6 @@
 # **Database Schema**
 
+<iframe width="560" height="315" src='https://dbdiagram.io/e/65b8534cac844320aefdd59f/65b85353ac844320aefdd5f8'> </iframe>
 
 ## Users
 
