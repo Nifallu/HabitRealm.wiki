@@ -95,30 +95,30 @@
         * So that I can manage my quest list and focus on current collaborative efforts.
 
 
-### To-Do List
-#### Create Task
-* As a user managing my daily tasks, I want to add a new task to my To-Do list.
-    * When I'm on the To-Do List page:
-        * I can add a new task with a title, description, due date, and priority.
-        * So that I can stay organized and prioritize my activities.
+### Rewards
+#### Create Reward
+* As a user seeking incentives for my achievements, I want to redeem a reward from the Rewards Shop.
+    * When I'm on the Rewards page:
+        * I can select an available reward and redeem it by spending my earned points or virtual currency.
+        * So that I can enjoy the benefits associated with the reward.
 
-#### Read Task
-* As a user, I want to view my existing tasks along with their due dates and priorities.
-    * When I'm on the To-Do List page:
-        * I can see a list of my tasks, each displaying its due date and priority.
-        * So that I can plan my day efficiently.
+#### Read Reward
+* As a user interested in my rewards, I want to view a list of available rewards and those I have acquired.
+    * When I'm on the Rewards page:
+        * I can see a comprehensive list of available rewards in the Rewards Shop and a separate list of rewards I've acquired.
+        * So that I can explore new incentives and keep track of my accomplishments.
 
-#### Update Task
-* As a user, I want to edit the details of an existing task.
-    * When I'm on the To-Do List page:
-        * I can modify the title, description, due date, or priority of an existing task.
-        * So that I can adapt to changes or refine task details.
+####Update Reward
+* As a user personalizing my rewards, I want to update the name, description, or other attributes of a reward I've acquired.
+    * When I'm on the Rewards page:
+        * I can modify the details of a reward I've acquired, such as its name or description.
+        * So that I can tailor my rewards to better suit my preferences or current goals.
 
-#### Delete Task
-* As a user, I want to delete a task that is no longer relevant.
-    * When I'm on the To-Do List page:
-        * I can remove an existing task from my list.
-        * So that I can keep my task list focused on current priorities.
+#### Delete Reward
+* As a user managing my rewards, I want to remove a reward from my inventory.
+    * When I'm on the Rewards page:
+        * I can delete an acquired reward that is no longer relevant or desired.
+        * So that I can keep my rewards organized and focused on items I find valuable.
 
 
 ### Parties/Groups
@@ -155,11 +155,3 @@
         * I can view graphs and charts illustrating my completion rates over time.
         * I can customize the time range for which I want to view statistics.
         * So that I can analyze my habits and tasks, identify patterns, and make informed adjustments.
-
-### Increment Buttons
-#### Update Habit Completion
-* As a user managing my habits, I want a quick way to update habit completions.
-    * When I'm on the Habit Tracking page:
-        * I can use the "+" button to increment the completion count of a habit.
-        * I can use the "-" button to decrement the completion count if I made a mistake.
-        * So that I can easily update my progress without navigating to a separate edit page.
