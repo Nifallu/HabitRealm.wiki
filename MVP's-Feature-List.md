@@ -38,8 +38,8 @@
 
 ## Avatar
 
-*Users can create a personalized avatar for their profile.
-*Users can choose from a variety of pre-defined avatar elements.
-*Users can purchase special avatar elements as rewards
-*Users can preview how an avatar element will look on their avatar before making a purchase or selection
-*Users can see the avatars of other party members in the Parties section
+* Users can create a personalized avatar for their profile.
+* Users can choose from a variety of pre-defined avatar elements.
+* Users can purchase special avatar elements as rewards
+* Users can preview how an avatar element will look on their avatar before making a purchase or selection
+* Users can see the avatars of other party members in the Parties section
