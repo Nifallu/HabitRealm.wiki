@@ -1,7 +1,6 @@
 # **Database Schema**
 
-
-![Untitled (5)](https://github.com/Nifallu/HabitRealm/assets/138709205/d360d110-b839-4865-b924-ca9c2464c7c9)
+![Untitled (6)](https://github.com/Nifallu/HabitRealm/assets/138709205/64975f55-bd5a-4584-927c-8c77d9c75554)
 
 
 ## Users
@@ -186,6 +185,7 @@
 | name            | string     | not null                  |
 | description     | textarea   | not null                  |
 | progress        | integer    |                           |
+| reward_points   | integer    |                           | 
 | created_at      | datetime   | not null                  |
 | updated_at      | datetime   |                           |
 
@@ -245,7 +245,7 @@
 | completion_rate  | float      | not null                    |
 | date             |            | not null                    |
 
-## `avatars`
+## `avatars` incomplete
 
 | column name      | data type  | details                     |
 |------------------|------------|-----------------------------|
@@ -256,7 +256,7 @@
 * `user_id` references `users.id` on `users` table
 
 
-## `avatar_rewards`
+## `avatar_rewards` incomplete
 
 | column name      | data type  | details                     |
 |------------------|------------|-----------------------------|
